@@ -5,7 +5,7 @@ set -euo pipefail
 # renovate: datasource=github-tags depName=mattermost/mattermost-mobile
 MATTERMOST_VERSION=v2.47.0
 # renovate: datasource=github-tags depName=nvm-sh/nvm
-NVM_VERSION=v0.41.0
+NVM_VERSION=v0.42.0
 
 # Default to debug
 TYPE=${1:-debug}
